@@ -43,7 +43,7 @@
   var RINGS  = 46;
 
   /* ================= 相机 ================= */
-  var CAM_D = 22.0;
+  var CAM_D = 42.0;
   var CAM_Y = 6.6;
   var TILT  = 0.085;
 
@@ -201,7 +201,7 @@
     cv.height = Math.round(H * DPR);
     ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
 
-    F = Math.min(H * 1.22, W * 2.45);
+    F = Math.min(H * 1.22, W * 2.45) * (CAM_D / 22.0);
     CX = W * 0.5;
     K0 = F / CAM_D;
     CY = H * 0.885 - CAM_Y * K0;
